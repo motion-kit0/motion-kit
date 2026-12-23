@@ -1,0 +1,21 @@
+{
+  "name": "motion-kit",
+  "version": "1.0.1",
+  "description": "Ready-made motion-graphics animations for videos (titles, captions, hooks, promo and profile cards, photo collages, transitions) in Bangla, English and 25+ other languages. Claude renders the bundled Remotion code exactly as it is and only puts in your words, colours and timing.",
+  "author": {
+    "name": "Motion Kit"
+  },
+  "homepage": "https://motion-kit0.web.app",
+  "license": "MIT",
+  "keywords": [
+    "motion-graphics",
+    "video",
+    "animation",
+    "remotion",
+    "reels",
+    "captions",
+    "titles",
+    "bangla"
+  ],
+  "repository": "https://github.com/motion-kit0/motion-kit"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "motion-kit",
+  "owner": {
+    "name": "Motion Kit"
+  },
+  "metadata": {
+    "description": "Ready-made motion-graphics animations for videos (titles, captions, hooks, promo and profile cards, photo collages, transitions) in Bangla, English and 25+ other languages. Claude renders the bundled Remotion code exactly as it is and only puts in your words, colours and timing."
+  },
+  "plugins": [
+    {
+      "name": "motion-kit",
+      "description": "Ready-made motion-graphics animations for videos (titles, captions, hooks, promo and profile cards, photo collages, transitions) in Bangla, English and 25+ other languages. Claude renders the bundled Remotion code exactly as it is and only puts in your words, colours and timing.",
+      "source": "./"
+    }
+  ]
+}

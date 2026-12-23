@@ -1,0 +1,70 @@
+Sound effects in this folder (Motion Kit, open-source edition)
+
+Every sound here was synthesized for Motion Kit with code (no recorded samples), except the pin sounds, which come
+from Kenney's Impact Sounds pack (CC0, kenney.nl, see own/kenney/KENNEY-LICENSE.txt). All of them are free to use,
+change and share under the plugin's MIT licence. own/ holds the base set made by tools/make_sfx.py; the files
+below are made from it (other speed or pitch, mixed) or synthesized the same way, at the loudness the animations expect.
+
+file  <-  made from
+arc.wav          <-  synthesized electric arc
+bells.wav        <-  synthesized bell tree
+boom.wav         <-  synthesized boom
+bubble.wav       <-  synthesized rising blip
+card.wav         <-  own/chime, higher, with own/whoosh-up
+chime.wav        <-  own/chime
+click.wav        <-  own/tick, lower
+drop.wav         <-  own/drop
+glitch.wav       <-  own/glitch
+hit.wav          <-  own/hit
+hum.wav          <-  synthesized electric hum
+impact.wav       <-  own/hit, deeper
+key-1.wav        <-  synthesized typewriter key
+key-2.wav        <-  synthesized typewriter key
+key-3.wav        <-  synthesized typewriter key
+key-4.wav        <-  synthesized typewriter key
+magic.wav        <-  own/sparkle with own/riser
+notify.wav       <-  synthesized two-note ding
+passby-1.wav     <-  own/whoosh-left, slower
+passby-2.wav     <-  own/whoosh-right, slower
+passby-3.wav     <-  own/whoosh-up, slower
+pin-1.wav        <-  Kenney Impact Sounds (CC0), own/kenney/pin-1
+pin-2.wav        <-  Kenney Impact Sounds (CC0), own/kenney/pin-2
+pin-3.wav        <-  Kenney Impact Sounds (CC0), own/kenney/pin-3
+pin-4.wav        <-  Kenney Impact Sounds (CC0), own/kenney/pin-4
+pin-5.wav        <-  Kenney Impact Sounds (CC0), own/kenney/pin-5
+pin-last.wav     <-  Kenney Impact Sounds (CC0), own/kenney/pin-last
+pop.wav          <-  own/pop
+pop-1.wav        <-  own/pop, higher
+pop-2.wav        <-  own/pop, lower
+pop-3.wav        <-  own/pop, higher
+pop-4.wav        <-  own/pop, lower
+press.wav        <-  own/tick with a soft thump
+punch-1.wav      <-  own/hit, short and higher
+punch-2.wav      <-  own/hit, short and higher
+punch-3.wav      <-  own/hit, short and higher
+punch-4.wav      <-  own/hit, short and higher
+riser.wav        <-  own/riser
+shimmer.wav      <-  own/sparkle, lower
+shock.wav        <-  own/hit with own/whoosh-out
+shutter.wav      <-  synthesized camera shutter
+slide.wav        <-  own/whoosh-left, faster
+spark.wav        <-  own/glitch, short and higher
+sparkle.wav      <-  own/sparkle
+spin.wav         <-  own/whoosh-out, slower
+swish-1.wav      <-  own/whoosh-right, faster
+swish-2.wav      <-  own/whoosh-left, faster
+swish-3.wav      <-  own/whoosh-up, faster
+swish-soft.wav   <-  own/whoosh-out, faster and softer
+tap-1.wav        <-  own/tick, higher
+tap-2.wav        <-  own/tick, lower
+tap-3.wav        <-  own/tick, higher
+thud.wav         <-  own/drop, deeper
+thunder.wav      <-  synthesized thunder
+tick.wav         <-  own/tick
+whoosh-down.wav  <-  own/whoosh-down
+whoosh-left.wav  <-  own/whoosh-left
+whoosh-out.wav   <-  own/whoosh-out
+whoosh-right.wav <-  own/whoosh-right
+whoosh-up.wav    <-  own/whoosh-up
+wind.wav         <-  synthesized wind
+zap.wav          <-  own/glitch, higher
